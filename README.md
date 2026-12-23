@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img width="960" height="366" alt="Pixel art of a developer working at night in front of a city skyline" src="https://github.com/user-attachments/assets/01e66331-b0de-4d35-b815-f5228e651de9" />
+  <img width="960" height="366" alt="Pixel art of a developer working at night in front of a city skyline" src="https://github.com/user-attachments/assets/9a587857-469c-4d27-873e-867e729bb40b"/>
 </p>
 
 <p align="center">
