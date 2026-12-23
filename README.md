@@ -1,16 +1,17 @@
-## Hi there 👋
+<h1 align="center">Hello, I'm William</h1>
 
-<!--
-**VVill-I-am/VVill-I-am** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Aerospace · Artificial intelligence · Embedded systems
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  I'm an aeronautical engineer with a double specialization in embedded systems and artificial intelligence.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img width="960" height="366" alt="Pixel art of a developer working at night in front of a city skyline" src="https://github.com/user-attachments/assets/01e66331-b0de-4d35-b815-f5228e651de9" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/williammoncada/">LinkedIn</a>
+</p>
